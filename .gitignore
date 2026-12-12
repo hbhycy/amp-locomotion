@@ -1,0 +1,23 @@
+# Allow only source, documentation and reviewed recordings.
+/*
+!/.gitignore
+!/README.md
+!/requirements*.txt
+!/docs/
+!/tests/
+!/src/
+!/evidence/
+/docs/*
+!/docs/*.md
+/src/*
+!/src/*.py
+/tests/*
+!/tests/*.py
+/evidence/*
+!/evidence/F3_AMP_360.mp4
+!/evidence/walk-stop-feedback-side.mp4
+!/evidence/walk-stop-immediate-side.mp4
+!/evidence/preview.gif
+!/evidence/stop-comparison.mp4
+!/evidence/stop-summary.json
+!/evidence/SHA256SUMS
